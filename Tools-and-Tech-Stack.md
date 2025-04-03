@@ -7,3 +7,7 @@
 * Python
 ## Database
 * MySQL
+## Tools
+* VSCode
+* GitHub
+* MySQL Work Bench
