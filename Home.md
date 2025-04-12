@@ -92,7 +92,6 @@ To Be Updated at the End
       <img src="https://github.com/user-attachments/assets/95a6a58b-5998-46ee-aca9-43c84062def1" width="150"><br>
       <p align="center">
         <b> Anil Kumar Anumola </b> <br>
-        Full stack Developer & QA Engineer <br>
         <a href="mailto:aa87025n@pace.edu">aa87025n@pace.edu</a> <br>
         <a href="mailto:Anilkumaranumola5599@gmail.com">Anilkumaranumola5599@gmail.com</a>
       </p>
