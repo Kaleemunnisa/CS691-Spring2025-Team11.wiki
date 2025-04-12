@@ -42,6 +42,9 @@ To Be Updated
 * MySQL Work Bench
 
 ## Installation
-To Be Updated
+To Be Updated at the End
+
+## Documentation
+To Be Updated at the End
 
 ## Contributors
