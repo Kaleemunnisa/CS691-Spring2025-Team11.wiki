@@ -1,9 +1,9 @@
 Welcome to the CS691-Spring2025-Team11 wiki!
 # SecurePass
-### What is SecurePass?
+## What is SecurePass?
 SecurePass is a password manager tool that assists users in creating, managing, and safely storing Passwords/Notes/Cards and Address for a variety of online accounts. It stores the Passwords/Notes/Cards and Address in an encrypted vault that can only be accessed with a master password, eliminating the need to memorize several complicated passwords.
 
-### Features
+## Features
 * Secure Login & Authentication
   * Email & password-based authentication with optional Two-Factor Authentication (2FA) for added security.
   * Secure hashing algorithms & RSA encryption for robust login protection.
@@ -22,3 +22,26 @@ SecurePass is a password manager tool that assists users in creating, managing, 
 * Cross-Platform Accessibility & Data Protection
   * Access Passwords/Notes/Cards and Address on multiple devices while keeping them secure.
   * Encrypted backup & restore functionality to prevent data loss.
+
+## Project Design
+To Be Updated
+
+## Tools & Tech Stack
+### Frontend/UI
+* HTML
+* JS
+* Bootstrap
+### Backend/API
+* PHP
+* Python
+### Database
+* MySQL
+### Tools
+* VSCode
+* GitHub
+* MySQL Work Bench
+
+## Installation
+To Be Updated
+
+## Contributors
