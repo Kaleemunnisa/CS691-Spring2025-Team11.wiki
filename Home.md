@@ -27,19 +27,57 @@ SecurePass is a password manager tool that assists users in creating, managing, 
 To Be Updated
 
 ## Tools & Tech Stack
-### Frontend/UI
-* HTML
-* JS
-* Bootstrap
-### Backend/API
-* PHP
-* Python
-### Database
-* MySQL
-### Tools
-* VSCode
-* GitHub
-* MySQL Work Bench
+<div style="overflow-x: auto; white-space: nowrap;">
+  <table>
+    <thead>
+      <tr>
+        <th>Frontend/UI</th>
+        <th>Backend/API</th>
+        <th>Database</th>
+        <th>Tools</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td align="center">
+          <img src="https://img.icons8.com/color/48/000000/html-5.png"/><br>HTML
+        </td>
+        <td align="center">
+          <img src="https://img.icons8.com/color/48/000000/php.png"/><br>PHP
+        </td>
+        <td align="center">
+          <img src="https://img.icons8.com/color/48/000000/mysql-logo.png"/><br>MySQL
+        </td>
+        <td align="center">
+          <img src="https://img.icons8.com/color/48/000000/visual-studio-code-2019.png"/><br>VSCode
+        </td>
+      </tr>
+      <tr>
+        <td align="center">
+          <img src="https://img.icons8.com/color/48/000000/javascript--v1.png"/><br>JS
+        </td>
+        <td align="center">
+          <img src="https://img.icons8.com/color/48/000000/python.png"/><br>Python
+        </td>
+        <td></td>
+        <td align="center">
+          <img src="https://img.icons8.com/ios-filled/50/000000/github.png"/><br>GitHub
+        </td>
+      </tr>
+      <tr>
+        <td align="center">
+          <img src="https://img.icons8.com/color/48/000000/bootstrap.png"/><br>Bootstrap
+        </td>
+        <td></td>
+        <td></td>
+        <td align="center">
+          <img src="https://img.icons8.com/ios/50/000000/mysql-logo.png"/><br>MySQL WorkBench
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
 
 ## Installation
 To Be Updated at the End
@@ -48,3 +86,17 @@ To Be Updated at the End
 To Be Updated at the End
 
 ## Contributors
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/95a6a58b-5998-46ee-aca9-43c84062def1" width="150"><br>
+      <p align="center">
+        <b> Anil Kumar Anumola </b> <br>
+        Full stack Developer & QA Engineer <br>
+        <a href="mailto:aa87025n@pace.edu">aa87025n@pace.edu</a> <br>
+        <a href="mailto:Anilkumaranumola5599@gmail.com">Anilkumaranumola5599@gmail.com</a>
+      </p>
+    </td>
+  </tr>
+</table>
+
