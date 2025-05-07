@@ -79,11 +79,8 @@ To Be Updated
 </div>
 
 
-## Installation
-To Be Updated at the End
-
-## Documentation
-To Be Updated at the End
+## Installation Manual
+[Installation  Manual](https://github.com/user-attachments/files/20092520/SecurePass.Prodution.Manual.pdf)
 
 ## Contributors
 <table>
