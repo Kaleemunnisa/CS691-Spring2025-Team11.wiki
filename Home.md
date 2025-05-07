@@ -1,5 +1,11 @@
 Welcome to the CS691-Spring2025-Team11 wiki!
 # SecurePass
+<html>
+<body>
+<img height="600" src="https://github.com/user-attachments/assets/b0223232-270c-410c-a772-a431720a2f50" alt="Banner image"/>
+</body>
+</html>
+
 ## What is SecurePass?
 SecurePass is a password manager tool that assists users in creating, managing, and safely storing Passwords/Notes/Cards and Address for a variety of online accounts. It stores the Passwords/Notes/Cards and Address in an encrypted vault that can only be accessed with a master password, eliminating the need to memorize several complicated passwords.
 
